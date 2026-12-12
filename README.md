@@ -17,7 +17,7 @@
 - feature : 기존 차량 센서 9개
 - Target: Correvit_vehiclesideslip_angle_COG
 
-데이터 출처: https://zenodo.org/records/15270060
+데이터 출처: https://zenodo.org/records/15270060<br>
 공식 GitHub: https://github.com/MB-Team-THI/UAHL-RevStED
 
 데이터 구성
