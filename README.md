@@ -1,14 +1,14 @@
 # Vehicle-Sideslip-Angle-Estimation
 기계학습실습 기말과제 - Vehicle Sideslip Angle Estimation
 
-1. 프로젝트 소개
+##1. 프로젝트 소개
 2026학년도 2학기 기계학습실습 기말 개별 프로젝트
 
 일반 자동차에 장착된 센서 데이터를 이용하여 차량의 횡슬립각(Vehicle Sideslip Angle)을 예측하는 머신러닝 회귀 프로젝트이다.
 
 횡슬립각은 차량이 바라보는 방향과 실제 이동 방향 사이의 각도로, 차량의 주행 안정성과 관련된 정보이다. 고가의 전문 측정 장비 없이 일반 차량 센서만으로 횡슬립각을 추정하는 것을 목표로 한다.
 
-2. 데이터셋
+##2. 데이터셋
 
 - 데이터셋: Real-world Vehicle State Estimation Dataset (ReV-StED)
 - 사용 파일: dataset.csv
@@ -50,7 +50,7 @@ Feature 설명
 - rear_lr_diff : 오른쪽 뒷바퀴 속도 - 왼쪽 뒷바퀴 속도
 - front_rear_diff : 앞바퀴 평균 속도 - 뒷바퀴 평균 속도
 
-3. 문제 해결 과정
+##3. 문제 해결 과정
 
 1. 필요한 Feature 및 Target 선택
 2. 결측치 확인 및 정차 데이터 제거
@@ -63,7 +63,7 @@ Feature 설명
 9. 좌우 및 앞뒤 바퀴 속도 차이를 이용한 특성 공학
 10. 최종 테스트 데이터 성능 평가
 
-4. 평가 지표
+##4. 평가 지표
 
 - MAE (Mean Absolute Error)
 - RMSE (Root Mean Squared Error)
@@ -72,7 +72,7 @@ Feature 설명
 
 횡슬립각은 차량의 주행 안정성과 관련된 정보이므로 큰 예측 오차를 줄이는 것이 중요하다. 따라서 큰 오차에 상대적으로 민감한 RMSE를 주요 모델 선정 기준으로 사용하였다.
 
-5. 실험 결과
+##5. 실험 결과
 
 하이퍼파라미터 조정 결과
 
@@ -93,7 +93,7 @@ Feature 설명
   
 최종적으로 Extra Trees, CatBoost, XGBoost의 평균 앙상블 모델과 11개의 입력 특성을 사용하였다.
 
-6. 실행 환경
+##6. 실행 환경
 
 - Google Colab
 - Python 3
@@ -110,7 +110,7 @@ Feature 설명
 - CatBoost
 
 
-7. 실행 방법
+##7. 실행 방법
 
 7-1. 저장소 파일 구성
 - main.ipynb : 데이터 전처리, 모델 학습, 성능 평가 코드
@@ -135,7 +135,7 @@ df = pd.read_csv('/content/dataset.csv')
 
 Colab 런타임이 초기화되면 업로드한 데이터 파일이 삭제될 수 있으므로 이 경우 dataset.csv를 다시 업로드해야 한다.
 
-8. 결론
+##8. 결론
 
 회귀 모델 비교, 하이퍼파라미터 조정, 앙상블 및 특성 공학을 통해 횡슬립각 예측 성능을 개선하였다.
 
